@@ -1,6 +1,6 @@
 Uso da Inteligência Artificial no Mundo
 
-Esse projeto foi criado para apresentar como a Ia tem sido usada no mundo atualmente.
+Esse projeto foi criado para apresentar como a Inteligência Artificial tem sido usada no mundo atualmente.
 
 Objetivos: 
 
@@ -20,7 +20,7 @@ Objetivos:
 
 
 
-Atualemte utilizamos a inteligência Artificial para tudo, fazendo com que nossas tarefas do dia a dia se tornem menos complexas e mais rápidas, com isso ganhamos tempo para outras tarefas, momentos com a família, hobbys etc.
+Atualmente utilizamos a inteligência Artificial para tudo, fazendo com que nossas tarefas do dia a dia se tornem menos complexas e mais rápidas, com isso ganhamos tempo para outras tarefas, momentos com a família, hobbys etc.
 
 
 
